@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "videos": [
+    {
+      "id": "boot01",
+      "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_videos/boot01.mp4",
+      "size": 37503,
+      "sha256": "c147fb712466fd392db5f24b771e26f7a3d6573b01aa399e931edf3618738dcd"
+    },
+    {
+      "id": "boot02",
+      "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_videos/boot02.mp4",
+      "size": 43552,
+      "sha256": "47a38a4aa6b7a3210c2b4ad2db8bc00105adc93feda66ee1a03babfecda67f99"
+    },
+    {
+      "id": "boot03",
+      "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_videos/boot03.mp4",
+      "size": 40443,
+      "sha256": "0bc00af3b98cd30da142bd1d3e368ce748e3be4ebb9c6a4028a68298dee79169"
+    }
+  ]
+}
