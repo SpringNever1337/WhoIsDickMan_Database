@@ -1,23 +1,71 @@
 {
-  "version": 1,
+  "version": 2,
   "videos": [
     {
-      "id": "boot01",
-      "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_videos/boot01.mp4",
-      "size": 37503,
-      "sha256": "c147fb712466fd392db5f24b771e26f7a3d6573b01aa399e931edf3618738dcd"
+      "id": "v01",
+      "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_videos/v01.mp4",
+      "size": 485018,
+      "sha256": "7800cf801ba2bd7db7d3108c3c4318123fdf5fd99f569b412124ce3514effa2a"
     },
     {
-      "id": "boot02",
-      "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_videos/boot02.mp4",
-      "size": 43552,
-      "sha256": "47a38a4aa6b7a3210c2b4ad2db8bc00105adc93feda66ee1a03babfecda67f99"
+      "id": "v02",
+      "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_videos/v02.mp4",
+      "size": 1078967,
+      "sha256": "2ffc074c31bd0accc14022f2761177c561b8b8756e3601f047e332b43c8ba94a"
     },
     {
-      "id": "boot03",
-      "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_videos/boot03.mp4",
-      "size": 40443,
-      "sha256": "0bc00af3b98cd30da142bd1d3e368ce748e3be4ebb9c6a4028a68298dee79169"
+      "id": "v03",
+      "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_videos/v03.mp4",
+      "size": 452574,
+      "sha256": "601e53a994d29e07b99d997cb10d7ea96cbbd4273f2f672d36c136ba051ef38f"
+    },
+    {
+      "id": "v04",
+      "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_videos/v04.mp4",
+      "size": 806710,
+      "sha256": "d015ac592a2a074a975b8f71f710664b14cbc2d353adad4a70f222645326392a"
+    },
+    {
+      "id": "v05",
+      "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_videos/v05.mp4",
+      "size": 443228,
+      "sha256": "ad6a3bfc6d109694cfb3acabbb4d779833ae2853b531943fdc54817b1ac3ae35"
+    },
+    {
+      "id": "v06",
+      "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_videos/v06.mp4",
+      "size": 528683,
+      "sha256": "368d51d19718b28738b00cb80183911e40348f2f871cbc2e7ec6ec850814c2f3"
+    },
+    {
+      "id": "v07",
+      "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_videos/v07.mp4",
+      "size": 2890299,
+      "sha256": "bcadfec9155b3703febb7e2b25f55d2e704c3e417d50cafd8db39fe0857f1033"
+    },
+    {
+      "id": "v08",
+      "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_videos/v08.mp4",
+      "size": 1235114,
+      "sha256": "da539274db60930ee3b1a3beeeb43a84c68a40d85f40ff47fe90c7d660c0ba8f"
+    },
+    {
+      "id": "v09",
+      "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_videos/v09.mp4",
+      "size": 2083998,
+      "sha256": "f4d8d6bcb9152a9c07884e3859c07861c8aae9aee6ebedb0279b428749f2a519"
+    },
+    {
+      "id": "v10",
+      "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_videos/v10.mp4",
+      "size": 393355,
+      "sha256": "108648ac764e758b2d91fad5a72d932c6f96b00a941b50840ddfd8dc069cb642"
+    },
+    {
+      "id": "v11",
+      "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_videos/v11.mp4",
+      "size": 841305,
+      "sha256": "af1ab1dbb7cbf3e902c939ae8b120144d6ebf3a7bea45c454c62887abb5cdf0f"
     }
   ]
 }
