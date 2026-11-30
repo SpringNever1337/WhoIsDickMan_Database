@@ -1,13 +1,13 @@
 {
-  "versionCode": 30309,
-  "versionName": "3.3.9",
+  "versionCode": 30400,
+  "versionName": "3.4.0",
   "update_mode": 1,
   "releaseUrl": "https://github.com/SpringNever1337/WhoIsDickMan_Database/releases/latest",
   "ldplayerUrl": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.0.37.0.exe",
-  "inactiveNotice": "这么好用的程序为何不分享给你的好友？请帮我们分享该软件，用户达到30人之后重新对已注册的人免费激活开放使用!!!你需要明白这点，请将该软件分享给你的同学!!!下载链接:https://github.com/SpringNever1337/WhoIsDickMan_Database/releases/tag/v83",
-  "notes": "【DickOnTop 2026-11-25 更新】\nAPK 3.3.9\n1. 修复了打开软件闪退的问题。",
-  "noticeEnabled": false,
+  "inactiveNotice": "如需帮助，可在闲鱼搜索「xD1337」联系管理员。",
+  "notes": "【DickOnTop 2026-11-30 更新】\nAPK 3.4.0\n1. 新增启动视频：启动时从云端拉取视频随机播放，支持本地缓存，只有新视频才重新下载\n2. 启动页改版：视频播放完直接进入登录/首页，过渡更顺滑，不再黑屏或卡住\n3. 播放时可以一键静音，视频尺寸自动适配屏幕，四周用画面模糊做背景\n4. 全部页面切换加入淡入上浮动画，操作更连贯\n5. 修复部分设备启动后停留在启动页的问题\n6. PC 启动器版本号同步为 3.4.0\n安装包在 Release 页面，覆盖安装即可，无需卸载。",
+  "noticeEnabled": true,
   "noticeTitle": "公告",
-  "noticeId": "20261125-4",
-  "notice": "欢迎使用 DickOnTop。\n如您在使用该程序遇到任何问题，请点击[我的]--[联系开发者]中取得帮助 :) \n祝您生活愉快 xD"
+  "noticeId": "20261130-1",
+  "notice": "欢迎使用 DickOnTop。3.4.0 已更新启动视频与页面动画，遇到问题可在闲鱼搜索「xD1337」联系管理员。"
 }
