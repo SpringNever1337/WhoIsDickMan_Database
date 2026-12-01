@@ -4,20 +4,44 @@
     {
       "id": "m01",
       "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_music/m01.mp3",
-      "size": 1025671,
-      "sha256": "e370b1bda67f4d650e90f17fcf31dbb15a47f1c4aca5f807d5d2b83b27546a9b"
+      "size": 5879057,
+      "sha256": "e0c680988d11ecbdf9f8c28296fdaf86f863cf90b3fb06c12266cef1de763131"
     },
     {
       "id": "m02",
       "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_music/m02.mp3",
-      "size": 1067049,
-      "sha256": "816d7ace87af1e66fed923b651d623111345565818f55195a668383f3c50182a"
+      "size": 2742901,
+      "sha256": "b60b2f23782b7a1c1e989b1aaa6b72ebce895b209b56906060a0f05b68a222d2"
     },
     {
       "id": "m03",
       "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_music/m03.mp3",
-      "size": 949185,
-      "sha256": "22c881747722483ba903d78f6e73c14b7afca971dcabf60a74ea215b892fc08b"
+      "size": 8345644,
+      "sha256": "3d3e844853dce53f8f323df12d017c69330446065bb579dff10e594ae8b0edaf"
+    },
+    {
+      "id": "m04",
+      "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_music/m04.mp3",
+      "size": 8162787,
+      "sha256": "abcaf29d73a62e444cccad80b6bf6cffd91668d7fdb7b0a70b85bd426f3177e7"
+    },
+    {
+      "id": "m05",
+      "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_music/m05.mp3",
+      "size": 8622542,
+      "sha256": "58a3576c3d4e83b27cb36ba00e47aaaea6efe7d00dfaaaf012555831bad98d3c"
+    },
+    {
+      "id": "m06",
+      "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_music/m06.mp3",
+      "size": 10162721,
+      "sha256": "7bfa61b90c6aa2e9a04fa852fe978afa33aa2d9ee2ff04d67a810f562d78cb65"
+    },
+    {
+      "id": "m07",
+      "url": "https://springnever1337.github.io/WhoIsDickMan_Database/boot_music/m07.mp3",
+      "size": 3602852,
+      "sha256": "2547a4e3ac8b34d55edd3cdf556ad58c2a5a2b772b8b2093794d216028adfb64"
     }
   ]
 }
