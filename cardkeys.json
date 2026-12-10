@@ -11,6 +11,17 @@
       "r": true,
       "used": [],
       "note": ""
+    },
+    {
+      "id": "ecb4099900a0",
+      "h": "ecb4099900a075c7b88ff8ec909f189792d30a1d1aecba37c2c202dac7cfb56a",
+      "m": "KCHR-****-****-****-FZFE",
+      "q": 1,
+      "u": 0,
+      "c": 1796909819,
+      "r": false,
+      "used": [],
+      "note": "测试卡密"
     }
   ]
 }
