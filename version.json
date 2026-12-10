@@ -5,7 +5,7 @@
   "releaseUrl": "https://github.com/SpringNever1337/WhoIsDickMan_Database/releases/latest",
   "ldplayerUrl": "https://lddl01.ldmnq.com/download/leidian14/ldinst_14.0.37.0.exe",
   "inactiveNotice": "如需帮助，可在闲鱼搜索「xD1337」联系管理员。",
-  "notes": "【DickOnTop 2026-12-10 更新】\nAPK 3.4.5\n1. 修复封禁 / 激活 / 卡密操作 401 问题\n2. 普通用户不再显示开发诊断信息，仅开发者可见详细原因\n3. 卡密激活提示优化，服务器异常统一提示稍后重试\n4.",
+  "notes": "【DickOnTop 2026-12-10 更新】\nAPK 3.4.5\n1. 修复封禁 / 激活 / 卡密操作 401 问题\n2. 普通用户不再显示开发诊断信息，仅开发者可见详细原因\n3. 卡密激活提示优化，服务器异常统一提示稍后重试",
   "noticeEnabled": true,
   "noticeTitle": "公告",
   "noticeId": "20261130-1",
